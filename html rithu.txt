@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rithana C B | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Hi, I'm Rithana C B 👋</h1>
+    <p>Civil Engineer | Structural Design Enthusiast</p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a passionate Civil Engineer with an interest in sustainable construction,
+      structural analysis, and modern infrastructure design. I enjoy working on projects
+      that combine creativity, safety, and efficiency to build a better world.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li><b>Design of Residential Building</b> – Designed a G+1 structure using AutoCAD and STAAD Pro.</li>
+      <li><b>Rainwater Harvesting System</b> – Proposed an efficient water conservation model for urban housing.</li>
+      <li><
